@@ -22,7 +22,7 @@ jobs:
                             -H "X-Interval: 10min" \
                             -H "X-Shift-IST: 5:30PM-11:30PM" \
                             -H "User-Agent: GitHub-Actions-AvisaExperts-Afternoon-3" \
-                            "https://avisaexperts.com/check_schedulenoti.php")
+                            "https://avisaexperts.com/schedulecron/check_schedulenoti.php")
           
           echo "📱 Server Response: $response"
           echo "✅ Afternoon Shift 3 completed successfully"
